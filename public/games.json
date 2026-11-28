@@ -1,5 +1,17 @@
 [
   {
+    "title": "Mini Golf Shot 62",
+    "slug": "20261128153824-golf-shot-422",
+    "description": "Aim game in crystal cave. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Aim",
+    "engineId": "golf-shot",
+    "date": "2026-11-28",
+    "createdAt": "2026-11-28T15:38:24.051Z",
+    "url": "games/20261128153824-golf-shot-422/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Neon Lane Racer 25",
     "slug": "20261127234428-lane-racer-835",
     "description": "Racing game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
