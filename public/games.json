@@ -1,5 +1,17 @@
 [
   {
+    "title": "Whack The Light Bugs 47",
+    "slug": "20261128221427-whack-lights-767",
+    "description": "Reaction game in cloud factory. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Reaction",
+    "engineId": "whack-lights",
+    "date": "2026-11-28",
+    "createdAt": "2026-11-28T22:14:27.769Z",
+    "url": "games/20261128221427-whack-lights-767/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Mini Golf Shot 62",
     "slug": "20261128153824-golf-shot-422",
     "description": "Aim game in crystal cave. V7 uses a separate game template, not the same engine with a new skin.",
