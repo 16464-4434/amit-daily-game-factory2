@@ -1,5 +1,17 @@
 [
   {
+    "title": "Basket Arc Challenge 11",
+    "slug": "20261129221616-basket-arc-911",
+    "description": "Sports game in cloud factory. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Sports",
+    "engineId": "basket-arc",
+    "date": "2026-11-29",
+    "createdAt": "2026-11-29T22:16:16.563Z",
+    "url": "games/20261129221616-basket-arc-911/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Maze Keys Escape 67",
     "slug": "20261129153946-maze-keys-877",
     "description": "Maze game in tiny city. V7 uses a separate game template, not the same engine with a new skin.",
