@@ -1,5 +1,17 @@
 [
   {
+    "title": "Avoid Arena Swarm 55",
+    "slug": "20261130192520-avoid-arena-325",
+    "description": "Survival game in tiny city. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Survival",
+    "engineId": "avoid-arena",
+    "date": "2026-11-30",
+    "createdAt": "2026-11-30T19:25:20.280Z",
+    "url": "games/20261130192520-avoid-arena-325/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Basket Arc Challenge 11",
     "slug": "20261129221616-basket-arc-911",
     "description": "Sports game in cloud factory. V7 uses a separate game template, not the same engine with a new skin.",
