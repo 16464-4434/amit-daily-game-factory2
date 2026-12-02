@@ -1,5 +1,17 @@
 [
   {
+    "title": "Stack Tower Builder 15",
+    "slug": "20261202025216-tower-stack-915",
+    "description": "Timing game in space bakery. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Timing",
+    "engineId": "tower-stack",
+    "date": "2026-12-02",
+    "createdAt": "2026-12-02T02:52:16.129Z",
+    "url": "games/20261202025216-tower-stack-915/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Treasure Mine Clicker 95",
     "slug": "20261201060805-mining-grid-725",
     "description": "Mining game in robot carnival. V7 uses a separate game template, not the same engine with a new skin.",
