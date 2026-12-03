@@ -1,5 +1,17 @@
 [
   {
+    "title": "Tiny Space Defender 56",
+    "slug": "20261203173017-space-shooter-776",
+    "description": "Shooter game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Shooter",
+    "engineId": "space-shooter",
+    "date": "2026-12-03",
+    "createdAt": "2026-12-03T17:30:17.888Z",
+    "url": "games/20261203173017-space-shooter-776/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Simon Orb Memory 58",
     "slug": "20261203074005-simon-orbs-328",
     "description": "Pattern game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
