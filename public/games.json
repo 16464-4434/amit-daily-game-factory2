@@ -1,5 +1,17 @@
 [
   {
+    "title": "Coin Cave Platformer 56",
+    "slug": "20261204224445-platform-coins-416",
+    "description": "Platformer game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Platformer",
+    "engineId": "platform-coins",
+    "date": "2026-12-04",
+    "createdAt": "2026-12-04T22:44:45.059Z",
+    "url": "games/20261204224445-platform-coins-416/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "One Button Cloud Flight 15",
     "slug": "20261204145811-flappy-gates-915",
     "description": "Flying game in space bakery. V7 uses a separate game template, not the same engine with a new skin.",
