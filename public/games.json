@@ -1,5 +1,17 @@
 [
   {
+    "title": "Beat Tap Studio 48",
+    "slug": "20261205222853-rhythm-tap-588",
+    "description": "Rhythm game in haunted arcade. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Rhythm",
+    "engineId": "rhythm-tap",
+    "date": "2026-12-05",
+    "createdAt": "2026-12-05T22:28:53.929Z",
+    "url": "games/20261205222853-rhythm-tap-588/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Color Brain Switch 18",
     "slug": "20261205154340-color-brain-198",
     "description": "Puzzle game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
