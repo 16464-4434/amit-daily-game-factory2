@@ -1,5 +1,17 @@
 [
   {
+    "title": "Color Brain Switch 18",
+    "slug": "20261205154340-color-brain-198",
+    "description": "Puzzle game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Puzzle",
+    "engineId": "color-brain",
+    "date": "2026-12-05",
+    "createdAt": "2026-12-05T15:43:40.299Z",
+    "url": "games/20261205154340-color-brain-198/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Coin Cave Platformer 56",
     "slug": "20261204224445-platform-coins-416",
     "description": "Platformer game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
