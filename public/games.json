@@ -1,5 +1,17 @@
 [
   {
+    "title": "Grid Snake Lab 62",
+    "slug": "20261206222855-snake-board-692",
+    "description": "Snake game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Snake",
+    "engineId": "snake-board",
+    "date": "2026-12-06",
+    "createdAt": "2026-12-06T22:28:55.286Z",
+    "url": "games/20261206222855-snake-board-692/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Keyboard Rain Rescue 31",
     "slug": "20261206154522-typing-rain-481",
     "description": "Typing game in tiny city. V7 uses a separate game template, not the same engine with a new skin.",
