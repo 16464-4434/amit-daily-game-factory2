@@ -1,5 +1,17 @@
 [
   {
+    "title": "Paddle Duel Galaxy 96",
+    "slug": "20261207194936-paddle-duel-456",
+    "description": "Pong game in haunted arcade. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Pong",
+    "engineId": "paddle-duel",
+    "date": "2026-12-07",
+    "createdAt": "2026-12-07T19:49:36.393Z",
+    "url": "games/20261207194936-paddle-duel-456/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Grid Snake Lab 62",
     "slug": "20261206222855-snake-board-692",
     "description": "Snake game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
