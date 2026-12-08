@@ -1,5 +1,17 @@
 [
   {
+    "title": "Fishing Timing Dock 36",
+    "slug": "20261208043802-fishing-timing-936",
+    "description": "Fishing game in haunted arcade. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Fishing",
+    "engineId": "fishing-timing",
+    "date": "2026-12-08",
+    "createdAt": "2026-12-08T04:38:02.070Z",
+    "url": "games/20261208043802-fishing-timing-936/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Paddle Duel Galaxy 96",
     "slug": "20261207194936-paddle-duel-456",
     "description": "Pong game in haunted arcade. V7 uses a separate game template, not the same engine with a new skin.",
