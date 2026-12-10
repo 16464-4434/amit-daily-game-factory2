@@ -1,5 +1,17 @@
 [
   {
+    "title": "Maze Keys Escape 63",
+    "slug": "20261210225833-maze-keys-153",
+    "description": "Maze game in laser aquarium. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Maze",
+    "engineId": "maze-keys",
+    "date": "2026-12-10",
+    "createdAt": "2026-12-10T22:58:33.751Z",
+    "url": "games/20261210225833-maze-keys-153/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Whack The Light Bugs 49",
     "slug": "20261210055703-whack-lights-499",
     "description": "Reaction game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
