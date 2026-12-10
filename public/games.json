@@ -1,5 +1,17 @@
 [
   {
+    "title": "Whack The Light Bugs 49",
+    "slug": "20261210055703-whack-lights-499",
+    "description": "Reaction game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Reaction",
+    "engineId": "whack-lights",
+    "date": "2026-12-10",
+    "createdAt": "2026-12-10T05:57:03.856Z",
+    "url": "games/20261210055703-whack-lights-499/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Mini Golf Shot 18",
     "slug": "20261209211441-golf-shot-828",
     "description": "Aim game in haunted arcade. V7 uses a separate game template, not the same engine with a new skin.",
