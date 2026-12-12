@@ -1,5 +1,17 @@
 [
   {
+    "title": "Stack Tower Builder 45",
+    "slug": "20261212222201-tower-stack-945",
+    "description": "Timing game in laser aquarium. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Timing",
+    "engineId": "tower-stack",
+    "date": "2026-12-12",
+    "createdAt": "2026-12-12T22:22:01.927Z",
+    "url": "games/20261212222201-tower-stack-945/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Treasure Mine Clicker 37",
     "slug": "20261212075133-mining-grid-667",
     "description": "Mining game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
