@@ -1,5 +1,17 @@
 [
   {
+    "title": "Tiny Space Defender 82",
+    "slug": "20261214055421-space-shooter-622",
+    "description": "Shooter game in candy volcano. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Shooter",
+    "engineId": "space-shooter",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-14T05:54:21.513Z",
+    "url": "games/20261214055421-space-shooter-622/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Simon Orb Memory 10",
     "slug": "20261213215050-simon-orbs-100",
     "description": "Pattern game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
