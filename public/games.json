@@ -1,5 +1,17 @@
 [
   {
+    "title": "One Button Cloud Flight 44",
+    "slug": "20261215020007-flappy-gates-404",
+    "description": "Flying game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Flying",
+    "engineId": "flappy-gates",
+    "date": "2026-12-15",
+    "createdAt": "2026-12-15T02:00:07.791Z",
+    "url": "games/20261215020007-flappy-gates-404/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Tiny Space Defender 82",
     "slug": "20261214055421-space-shooter-622",
     "description": "Shooter game in candy volcano. V7 uses a separate game template, not the same engine with a new skin.",
