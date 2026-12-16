@@ -1,5 +1,17 @@
 [
   {
+    "title": "Keyboard Rain Rescue 80",
+    "slug": "20261216172128-typing-rain-800",
+    "description": "Typing game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Typing",
+    "engineId": "typing-rain",
+    "date": "2026-12-16",
+    "createdAt": "2026-12-16T17:21:28.657Z",
+    "url": "games/20261216172128-typing-rain-800/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Beat Tap Studio 63",
     "slug": "20261216072903-rhythm-tap-423",
     "description": "Rhythm game in space bakery. V7 uses a separate game template, not the same engine with a new skin.",
