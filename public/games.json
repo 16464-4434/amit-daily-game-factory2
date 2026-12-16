@@ -1,5 +1,17 @@
 [
   {
+    "title": "Beat Tap Studio 63",
+    "slug": "20261216072903-rhythm-tap-423",
+    "description": "Rhythm game in space bakery. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Rhythm",
+    "engineId": "rhythm-tap",
+    "date": "2026-12-16",
+    "createdAt": "2026-12-16T07:29:03.911Z",
+    "url": "games/20261216072903-rhythm-tap-423/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Color Brain Switch 36",
     "slug": "20261216022609-color-brain-666",
     "description": "Puzzle game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
