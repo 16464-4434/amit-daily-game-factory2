@@ -1,5 +1,17 @@
 [
   {
+    "title": "Grid Snake Lab 58",
+    "slug": "20261216224641-snake-board-958",
+    "description": "Snake game in candy volcano. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Snake",
+    "engineId": "snake-board",
+    "date": "2026-12-16",
+    "createdAt": "2026-12-16T22:46:41.737Z",
+    "url": "games/20261216224641-snake-board-958/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Keyboard Rain Rescue 80",
     "slug": "20261216172128-typing-rain-800",
     "description": "Typing game in pirate classroom. V7 uses a separate game template, not the same engine with a new skin.",
