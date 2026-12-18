@@ -1,5 +1,17 @@
 [
   {
+    "title": "Brick Blaster Arena 91",
+    "slug": "20261218125608-brick-blaster-991",
+    "description": "Breakout game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Breakout",
+    "engineId": "brick-blaster",
+    "date": "2026-12-18",
+    "createdAt": "2026-12-18T12:56:08.258Z",
+    "url": "games/20261218125608-brick-blaster-991/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Fishing Timing Dock 43",
     "slug": "20261217195924-fishing-timing-583",
     "description": "Fishing game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
