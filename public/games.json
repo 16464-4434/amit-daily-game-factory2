@@ -1,5 +1,17 @@
 [
   {
+    "title": "Neon Lane Racer 99",
+    "slug": "20261218200556-lane-racer-639",
+    "description": "Racing game in space bakery. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Racing",
+    "engineId": "lane-racer",
+    "date": "2026-12-18",
+    "createdAt": "2026-12-18T20:05:56.649Z",
+    "url": "games/20261218200556-lane-racer-639/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Brick Blaster Arena 91",
     "slug": "20261218125608-brick-blaster-991",
     "description": "Breakout game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
