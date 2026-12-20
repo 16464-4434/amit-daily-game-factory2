@@ -1,5 +1,17 @@
 [
   {
+    "title": "Basket Arc Challenge 22",
+    "slug": "20261220193554-basket-arc-292",
+    "description": "Sports game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Sports",
+    "engineId": "basket-arc",
+    "date": "2026-12-20",
+    "createdAt": "2026-12-20T19:35:54.802Z",
+    "url": "games/20261220193554-basket-arc-292/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Maze Keys Escape 92",
     "slug": "20261220123119-maze-keys-362",
     "description": "Maze game in crystal cave. V7 uses a separate game template, not the same engine with a new skin.",
