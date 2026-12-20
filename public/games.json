@@ -1,5 +1,17 @@
 [
   {
+    "title": "Maze Keys Escape 92",
+    "slug": "20261220123119-maze-keys-362",
+    "description": "Maze game in crystal cave. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Maze",
+    "engineId": "maze-keys",
+    "date": "2026-12-20",
+    "createdAt": "2026-12-20T12:31:19.697Z",
+    "url": "games/20261220123119-maze-keys-362/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Whack The Light Bugs 84",
     "slug": "20261219191922-whack-lights-894",
     "description": "Reaction game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
