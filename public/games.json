@@ -1,5 +1,17 @@
 [
   {
+    "title": "Treasure Mine Clicker 51",
+    "slug": "20261221224441-mining-grid-141",
+    "description": "Mining game in laser aquarium. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Mining",
+    "engineId": "mining-grid",
+    "date": "2026-12-21",
+    "createdAt": "2026-12-21T22:44:41.583Z",
+    "url": "games/20261221224441-mining-grid-141/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Avoid Arena Swarm 73",
     "slug": "20261221153951-avoid-arena-163",
     "description": "Survival game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
