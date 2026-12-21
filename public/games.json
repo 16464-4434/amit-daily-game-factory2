@@ -1,5 +1,17 @@
 [
   {
+    "title": "Avoid Arena Swarm 73",
+    "slug": "20261221153951-avoid-arena-163",
+    "description": "Survival game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Survival",
+    "engineId": "avoid-arena",
+    "date": "2026-12-21",
+    "createdAt": "2026-12-21T15:39:51.363Z",
+    "url": "games/20261221153951-avoid-arena-163/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Basket Arc Challenge 22",
     "slug": "20261220193554-basket-arc-292",
     "description": "Sports game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
