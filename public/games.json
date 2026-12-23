@@ -1,5 +1,17 @@
 [
   {
+    "title": "Tiny Space Defender 51",
+    "slug": "20261223205438-space-shooter-321",
+    "description": "Shooter game in laser aquarium. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Shooter",
+    "engineId": "space-shooter",
+    "date": "2026-12-23",
+    "createdAt": "2026-12-23T20:54:38.959Z",
+    "url": "games/20261223205438-space-shooter-321/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Simon Orb Memory 10",
     "slug": "20261223135753-simon-orbs-460",
     "description": "Pattern game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
