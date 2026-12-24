@@ -1,5 +1,17 @@
 [
   {
+    "title": "One Button Cloud Flight 74",
+    "slug": "20261224140019-flappy-gates-794",
+    "description": "Flying game in crystal cave. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Flying",
+    "engineId": "flappy-gates",
+    "date": "2026-12-24",
+    "createdAt": "2026-12-24T14:00:19.137Z",
+    "url": "games/20261224140019-flappy-gates-794/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Tiny Space Defender 51",
     "slug": "20261223205438-space-shooter-321",
     "description": "Shooter game in laser aquarium. V7 uses a separate game template, not the same engine with a new skin.",
