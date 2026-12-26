@@ -1,5 +1,17 @@
 [
   {
+    "title": "Keyboard Rain Rescue 73",
+    "slug": "20261226132047-typing-rain-793",
+    "description": "Typing game in tiny city. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Typing",
+    "engineId": "typing-rain",
+    "date": "2026-12-26",
+    "createdAt": "2026-12-26T13:20:47.738Z",
+    "url": "games/20261226132047-typing-rain-793/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Beat Tap Studio 28",
     "slug": "20261225205348-rhythm-tap-838",
     "description": "Rhythm game in candy volcano. V7 uses a separate game template, not the same engine with a new skin.",
