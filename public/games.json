@@ -1,5 +1,17 @@
 [
   {
+    "title": "Paddle Duel Galaxy 63",
+    "slug": "20261227133024-paddle-duel-423",
+    "description": "Pong game in space bakery. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Pong",
+    "engineId": "paddle-duel",
+    "date": "2026-12-27",
+    "createdAt": "2026-12-27T13:30:24.015Z",
+    "url": "games/20261227133024-paddle-duel-423/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Grid Snake Lab 14",
     "slug": "20261226194338-snake-board-374",
     "description": "Snake game in crystal cave. V7 uses a separate game template, not the same engine with a new skin.",
