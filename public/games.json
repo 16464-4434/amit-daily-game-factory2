@@ -1,5 +1,17 @@
 [
   {
+    "title": "Brick Blaster Arena 72",
+    "slug": "20261228165231-brick-blaster-162",
+    "description": "Breakout game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Breakout",
+    "engineId": "brick-blaster",
+    "date": "2026-12-28",
+    "createdAt": "2026-12-28T16:52:31.896Z",
+    "url": "games/20261228165231-brick-blaster-162/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Fishing Timing Dock 33",
     "slug": "20261227200445-fishing-timing-753",
     "description": "Fishing game in laser aquarium. V7 uses a separate game template, not the same engine with a new skin.",
