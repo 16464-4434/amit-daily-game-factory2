@@ -1,5 +1,17 @@
 [
   {
+    "title": "Neon Lane Racer 78",
+    "slug": "20261229001811-lane-racer-978",
+    "description": "Racing game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Racing",
+    "engineId": "lane-racer",
+    "date": "2026-12-29",
+    "createdAt": "2026-12-29T00:18:11.994Z",
+    "url": "games/20261229001811-lane-racer-978/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Brick Blaster Arena 72",
     "slug": "20261228165231-brick-blaster-162",
     "description": "Breakout game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
