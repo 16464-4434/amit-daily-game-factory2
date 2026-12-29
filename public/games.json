@@ -1,5 +1,17 @@
 [
   {
+    "title": "Mini Golf Shot 16",
+    "slug": "20261229150935-golf-shot-376",
+    "description": "Aim game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Aim",
+    "engineId": "golf-shot",
+    "date": "2026-12-29",
+    "createdAt": "2026-12-29T15:09:35.008Z",
+    "url": "games/20261229150935-golf-shot-376/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Neon Lane Racer 78",
     "slug": "20261229001811-lane-racer-978",
     "description": "Racing game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
