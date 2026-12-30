@@ -1,5 +1,17 @@
 [
   {
+    "title": "Maze Keys Escape 52",
+    "slug": "20261230142908-maze-keys-952",
+    "description": "Maze game in ice cream planet. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Maze",
+    "engineId": "maze-keys",
+    "date": "2026-12-30",
+    "createdAt": "2026-12-30T14:29:08.655Z",
+    "url": "games/20261230142908-maze-keys-952/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Whack The Light Bugs 97",
     "slug": "20261229215604-whack-lights-907",
     "description": "Reaction game in jungle subway. V7 uses a separate game template, not the same engine with a new skin.",
