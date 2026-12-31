@@ -1,5 +1,17 @@
 [
   {
+    "title": "Treasure Mine Clicker 29",
+    "slug": "20261231213248-mining-grid-209",
+    "description": "Mining game in robot carnival. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Mining",
+    "engineId": "mining-grid",
+    "date": "2026-12-31",
+    "createdAt": "2026-12-31T21:32:48.319Z",
+    "url": "games/20261231213248-mining-grid-209/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Avoid Arena Swarm 29",
     "slug": "20261231144040-avoid-arena-749",
     "description": "Survival game in robot carnival. V7 uses a separate game template, not the same engine with a new skin.",
