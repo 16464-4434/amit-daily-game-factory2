@@ -1,5 +1,17 @@
 [
   {
+    "title": "Stack Tower Builder 42",
+    "slug": "20270101150429-tower-stack-582",
+    "description": "Timing game in moon desert. V7 uses a separate game template, not the same engine with a new skin.",
+    "genre": "Timing",
+    "engineId": "tower-stack",
+    "date": "2027-01-01",
+    "createdAt": "2027-01-01T15:04:29.260Z",
+    "url": "games/20270101150429-tower-stack-582/",
+    "generatorModel": "v7-not-same-local",
+    "uniqueCatalogSize": 20
+  },
+  {
     "title": "Treasure Mine Clicker 29",
     "slug": "20261231213248-mining-grid-209",
     "description": "Mining game in robot carnival. V7 uses a separate game template, not the same engine with a new skin.",
